@@ -1,0 +1,8 @@
+
+"starwarsrp"
+{
+	"base" 			"helix"
+	"title" 		"StarWarsRP"
+	"author" 		"nebulous"
+	"menusystem"	"1"
+}
